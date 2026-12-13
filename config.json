@@ -1,0 +1,44 @@
+{
+  "model": {
+    "node_feat_dim": 128,
+    "pair_feat_dim": 64,
+    "joint_pair_feat_dim": 32,
+    "codebook_size": 256,
+    "vq_normalize": true,
+    "cutoff": 15,
+    "knn": 15
+  },
+  "pretrain": {
+    "num_workers": 0,
+    "threads": 4,
+    "branch_layers": 2,
+    "joint_layers": 2,
+    "distance_bins": 32,
+    "max_pairs": 2048,
+    "init_batches": 8,
+    "dead_patience": 3,
+    "mask_ratio": 0.15,
+    "noise_std": 1,
+    "vq_weight": 0.5,
+    "protein_weight": 1,
+    "rna_weight": 1,
+    "distance_weight": 1
+  },
+  "finetune": {
+    "branch_layers": 3,
+    "joint_layers": 4,
+    "mlp_hidden": 128,
+    "amp_dtype": "auto",
+    "threads": 2,
+    "num_workers": 0,
+    "activation_checkpointing": true
+  },
+  "benchmarks": {
+    "PRA310": {
+      "eval_batch_size": 0
+    },
+    "PRA201": {
+      "eval_batch_size": 1
+    }
+  }
+}

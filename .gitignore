@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.vscode/
+.idea/
+.env
+.DS_Store
+Thumbs.db
+
+# Local benchmark inputs, model weights and validation records
+/data/
+/checkpoints/
+/runs/
+/reference/predictions.csv
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.tmp

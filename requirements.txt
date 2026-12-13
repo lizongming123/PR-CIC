@@ -1,0 +1,9 @@
+# Runtime dependencies for Python 3.11 or 3.12.
+# For GPU use, install the CUDA build of PyTorch first (see README.md).
+torch>=2.7.0,<2.8
+
+# Numerical computation, benchmark tables, evaluation and PDB parsing.
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+biopython==1.85
